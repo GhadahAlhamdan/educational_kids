@@ -1,22 +1,21 @@
 # Educational Kids App
 
-This Flutter project is an interactive educational app designed for kids. 
-It features various learning modules and gamified elements to enhance engagement. 
-Users can track their progress, complete units, and earn rewards such as crowns. 
+- This Flutter project is an interactive educational app designed for kids. 
+- It features various learning modules and gamified elements to enhance engagement. 
+- Users can track their progress, complete units, and earn rewards such as crowns. 
 The app includes:
-Login & Sign Up: Secure authentication with validation.
-Home Screen: Overview of learning modules and progress.
-Challenges: Interactive challenges for kids to practice learning.
-Profile: User information and progress tracking.
-Room/Unit Details: Detailed view of a learning unit with progress bars and interactive elements.
-Gamified UI: Tri-circle containers representing different topics with locked/unlocked states.
-Bottom Navigation Bar: Quick navigation between Home, Challenges, Profile, and Settings.
-Key Features:
-Scrollable unit screens with progress bars.
-Animated and interactive elements such as crowns and horse images for rewards.
-Customizable components like TriCircleContainer and CustomTextField.
-Full responsive design for mobile screens.
-Safe area handling for top containers and navigation bars.
+* Login & Sign Up: Secure authentication with validation.
+* Home Screen: Overview of learning modules and progress.
+* Challenges: Interactive challenges for kids to practice learning.
+* Profile: User information and progress tracking.
+* Room/Unit Details: Detailed view of a learning unit with progress bars and      interactive elements.
+* Gamified UI: Tri-circle containers representing different topics with locked/unlocked states.
+* Bottom Navigation Bar: Quick navigation between Home, Challenges, Profile, and Settings.
+- Key Features:
+* Scrollable unit screens with progress bars.
+* Animated and interactive elements such as crowns and horse images for rewards.
+* Customizable components like TriCircleContainer and CustomTextField.
+* Safe area handling for top containers and navigation bars.
 
 
 ## Setup Instructions
